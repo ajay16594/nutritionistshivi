@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nutritionist Shivi Gusain — Clinical Nutritionist, Delhi</title>
+<meta name="description" content="Shivi Gusain is a leading Clinical Nutritionist in Delhi specialising in Weight Loss, PCOS, and Diabetes management through personalised, science-backed nutrition plans.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --white: #FFFFFF;
+  --offwhite: #FAFAF9;
+  --grey-50: #F9FAFB;
+  --grey-100: #F3F4F6;
+  --grey-200: #E5E7EB;
+  --grey-400: #9CA3AF;
+  --grey-500: #6B7280;
+  --grey-700: #374151;
+  --charcoal: #1C1C1E;
+  --emerald: #0F5C4A;
+  --emerald-light: #166534;
+  --emerald-tint: #ECFDF5;
+  --emerald-mid: #D1FAE5;
+  --gold: #92400E;
+  --gold-bg: #FFFBEB;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'DM Sans',sans-serif;color:var(--charcoal);background:var(--white);overflow-x:hidden;line-height:1.6;}
+h1,h2,h3,h4{font-family:'Playfair Display',serif;line-height:1.15;}
+a{text-decoration:none;color:inherit;}
+.wrap{max-width:1160px;margin:0 auto;padding:0 32px;}
+.eyebrow{font-size:0.72rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--emerald);font-weight:600;font-family:'DM Sans',sans-serif;}
+
+/* TOP BAR */
+.topbar{background:var(--emerald);color:rgba(255,255,255,0.9);padding:9px 0;font-size:0.82rem;}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;}
+.topbar a{color:rgba(255,255,255,0.9);}
+.topbar a:hover{color:#fff;}
+.tb-left,.tb-right{display:flex;gap:24px;align-items:center;}
+.tb-item{display:flex;align-items:center;gap:7px;}
+
+/* HEADER */
+header{position:sticky;top:0;z-index:200;background:rgba(255,255,255,0.97);backdrop-filter:blur(10px);border-bottom:1px solid var(--grey-200);}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:16px 32px;max-width:1160px;margin:0 auto;}
+.logo{display:flex;align-items:center;gap:12px;}
+.logo-icon{width:38px;height:38px;background:var(--emerald);border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.logo-icon svg{width:22px;height:22px;fill:none;stroke:#fff;stroke-width:2;}
+.logo-text{font-family:'Playfair Display',serif;}
+.logo-text .name{font-size:1.1rem;font-weight:700;color:var(--charcoal);display:block;line-height:1.1;}
+.logo-text .title{font-size:0.72rem;color:var(--grey-500);letter-spacing:0.08em;text-transform:uppercase;font-family:'DM Sans',sans-serif;}
+nav ul{display:flex;gap:30px;list-style:none;}
+nav ul a{font-size:0.9rem;font-weight:500;color:var(--grey-700);transition:color .2s;}
+nav ul a:hover{color:var(--emerald);}
+.nav-cta{background:var(--emerald);color:#fff;padding:11px 24px;border-radius:8px;font-size:0.88rem;font-weight:600;transition:background .2s,transform .2s;}
+.nav-cta:hover{background:var(--emerald-light);transform:translateY(-1px);}
+.menu-btn{display:none;background:none;border:none;cursor:pointer;padding:4px;}
+.menu-btn span{display:block;width:22px;height:2px;background:var(--charcoal);margin:5px 0;transition:.3s;}
+
+/* HERO */
+.hero{background:var(--white);padding:90px 0 80px;position:relative;overflow:hidden;}
+.hero::before{content:'';position:absolute;right:-200px;top:-100px;width:700px;height:700px;border-radius:50%;background:var(--emerald-tint);opacity:0.5;z-index:0;}
+.hero::after{content:'';position:absolute;right:60px;top:40px;width:400px;height:400px;border-radius:50%;background:var(--emerald-mid);opacity:0.3;z-index:0;}
+.hero .wrap{display:grid;grid-template-columns:1.1fr 0.9fr;gap:80px;align-items:center;position:relative;z-index:1;}
+.hero-tag{display:inline-flex;align-items:center;gap:8px;background:var(--emerald-tint);border:1px solid var(--emerald-mid);color:var(--emerald);padding:7px 16px;border-radius:999px;font-size:0.8rem;font-weight:600;margin-bottom:24px;}
+.hero-tag::before{content:'●';font-size:0.5rem;animation:pulse 2s infinite;}
+@keyframes pulse{0%,100%{opacity:1;}50%{opacity:0.3;}}
+.hero h1{font-size:clamp(2.6rem,4.5vw,3.8rem);color:var(--charcoal);margin-bottom:22px;font-weight:700;}
+.hero h1 em{font-style:italic;color:var(--emerald);}
+.hero-sub{font-size:1.05rem;color:var(--grey-500);max-width:500px;margin-bottom:36px;line-height:1.7;}
+.hero-stats{display:flex;gap:32px;margin-bottom:40px;}
+.stat{border-left:3px solid var(--emerald);padding-left:14px;}
+.stat .num{font-family:'Playfair Display',serif;font-size:1.7rem;font-weight:700;color:var(--charcoal);line-height:1;}
+.stat .lbl{font-size:0.78rem;color:var(--grey-500);margin-top:3px;}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap;}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:8px;font-weight:600;font-size:0.92rem;cursor:pointer;border:none;transition:all .2s;font-family:'DM Sans',sans-serif;}
+.btn-emerald{background:var(--emerald);color:#fff;}
+.btn-emerald:hover{background:var(--emerald-light);transform:translateY(-2px);box-shadow:0 8px 24px rgba(15,92,74,0.3);}
+.btn-outline{background:transparent;color:var(--emerald);border:2px solid var(--emerald);}
+.btn-outline:hover{background:var(--emerald);color:#fff;}
+
+/* Hero card */
+.hero-card{background:var(--white);border-radius:20px;padding:36px;box-shadow:0 20px 60px rgba(0,0,0,0.1);border:1px solid var(--grey-200);}
+.hero-card h3{font-size:1.3rem;margin-bottom:6px;color:var(--charcoal);}
+.hero-card p{font-size:0.88rem;color:var(--grey-500);margin-bottom:24px;}
+.consult-form .field{margin-bottom:14px;}
+.consult-form label{display:block;font-size:0.78rem;font-weight:600;color:var(--grey-700);margin-bottom:6px;text-transform:uppercase;letter-spacing:0.05em;}
+.consult-form input,.consult-form select{width:100%;padding:11px 14px;border:1.5px solid var(--grey-200);border-radius:8px;font-family:'DM Sans',sans-serif;font-size:0.92rem;color:var(--charcoal);outline:none;transition:border-color .2s;background:var(--white);}
+.consult-form input:focus,.consult-form select:focus{border-color:var(--emerald);}
+.trust-row{display:flex;align-items:center;gap:8px;margin-top:14px;font-size:0.78rem;color:var(--grey-500);}
+
+/* MARQUEE */
+.marquee-bar{background:var(--emerald);padding:14px 0;overflow:hidden;}
+.marquee-track{display:flex;gap:48px;animation:marquee 22s linear infinite;white-space:nowrap;}
+.marquee-track span{color:rgba(255,255,255,0.85);font-size:0.85rem;font-weight:500;display:flex;align-items:center;gap:12px;}
+.marquee-track span::after{content:'✦';color:rgba(255,255,255,0.4);font-size:0.7rem;}
+@keyframes marquee{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+
+/* ABOUT */
+.about{padding:100px 0;background:var(--offwhite);}
+.about .wrap{display:grid;grid-template-columns:0.9fr 1.1fr;gap:70px;align-items:center;}
+.about-img-wrap{position:relative;}
+.about-img{aspect-ratio:4/5;border-radius:20px;background:linear-gradient(160deg,var(--emerald-mid),var(--emerald-tint));overflow:hidden;position:relative;}
+.about-img-placeholder{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--emerald);opacity:0.5;}
+.about-img-placeholder svg{width:64px;height:64px;margin-bottom:12px;}
+.about-img-placeholder p{font-size:0.85rem;}
+.about-badge{position:absolute;bottom:-20px;right:-20px;background:var(--white);border-radius:14px;padding:16px 20px;box-shadow:0 10px 30px rgba(0,0,0,0.1);border:1px solid var(--grey-200);text-align:center;}
+.about-badge .big{font-family:'Playfair Display',serif;font-size:2rem;font-weight:700;color:var(--emerald);line-height:1;}
+.about-badge .sm{font-size:0.75rem;color:var(--grey-500);margin-top:4px;}
+.about-content .eyebrow{margin-bottom:12px;display:block;}
+.about-content h2{font-size:clamp(1.8rem,3vw,2.5rem);margin-bottom:18px;}
+.about-content p{color:var(--grey-500);margin-bottom:16px;font-size:0.98rem;line-height:1.8;}
+.quals{display:flex;flex-direction:column;gap:10px;margin-top:24px;}
+.qual{display:flex;align-items:center;gap:12px;font-size:0.9rem;color:var(--grey-700);}
+.qual::before{content:'✓';width:22px;height:22px;background:var(--emerald-tint);color:var(--emerald);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.75rem;font-weight:700;flex-shrink:0;}
+
+/* CONDITIONS */
+.conditions{padding:100px 0;background:var(--white);}
+.section-head{text-align:center;max-width:600px;margin:0 auto 56px;}
+.section-head .eyebrow{display:block;margin-bottom:12px;}
+.section-head h2{font-size:clamp(1.8rem,3vw,2.4rem);margin-bottom:14px;}
+.section-head p{color:var(--grey-500);font-size:0.98rem;}
+.conditions-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+.cond-card{background:var(--offwhite);border-radius:16px;padding:32px 28px;border:1px solid var(--grey-200);transition:all .25s;cursor:default;}
+.cond-card:hover{border-color:var(--emerald);box-shadow:0 12px 36px rgba(15,92,74,0.1);transform:translateY(-4px);}
+.cond-icon{width:52px;height:52px;border-radius:14px;background:var(--emerald-tint);display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:18px;}
+.cond-card h3{font-size:1.1rem;margin-bottom:10px;color:var(--charcoal);}
+.cond-card p{font-size:0.88rem;color:var(--grey-500);line-height:1.7;}
+
+/* PROGRAMS / PRICING */
+.programs{padding:100px 0;background:var(--offwhite);}
+.programs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:56px;}
+.prog-card{background:var(--white);border-radius:16px;padding:36px 30px;border:1px solid var(--grey-200);position:relative;transition:all .25s;}
+.prog-card:hover{box-shadow:0 16px 48px rgba(0,0,0,0.09);transform:translateY(-4px);}
+.prog-card.featured{border-color:var(--emerald);background:var(--emerald);}
+.prog-card.featured h3,.prog-card.featured p,.prog-card.featured .prog-includes li{color:rgba(255,255,255,0.9);}
+.prog-card.featured .prog-price{color:#fff;}
+.prog-card.featured .prog-period{color:rgba(255,255,255,0.6);}
+.prog-badge{position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--gold-bg);color:var(--gold);border:1px solid #FDE68A;padding:4px 14px;border-radius:999px;font-size:0.72rem;font-weight:700;white-space:nowrap;letter-spacing:0.05em;}
+.prog-card h3{font-size:1.15rem;margin-bottom:8px;}
+.prog-card p{font-size:0.88rem;color:var(--grey-500);margin-bottom:24px;line-height:1.6;}
+.prog-price{font-family:'Playfair Display',serif;font-size:2.2rem;font-weight:700;color:var(--charcoal);}
+.prog-period{font-size:0.82rem;color:var(--grey-400);font-family:'DM Sans',sans-serif;font-weight:400;}
+.prog-divider{height:1px;background:var(--grey-200);margin:20px 0;}
+.prog-card.featured .prog-divider{background:rgba(255,255,255,0.2);}
+.prog-includes{list-style:none;display:flex;flex-direction:column;gap:10px;margin-bottom:28px;}
+.prog-includes li{font-size:0.88rem;color:var(--grey-700);display:flex;align-items:center;gap:10px;}
+.prog-includes li::before{content:'✓';color:var(--emerald);font-weight:700;flex-shrink:0;}
+.prog-card.featured .prog-includes li::before{color:#6EE7B7;}
+.btn-prog{width:100%;text-align:center;padding:13px;border-radius:8px;font-weight:600;font-size:0.9rem;font-family:'DM Sans',sans-serif;cursor:pointer;border:none;transition:all .2s;}
+.btn-prog-outline{background:transparent;border:2px solid var(--emerald);color:var(--emerald);}
+.btn-prog-outline:hover{background:var(--emerald);color:#fff;}
+.btn-prog-white{background:#fff;color:var(--emerald);}
+.btn-prog-white:hover{background:var(--emerald-tint);}
+
+/* PAYMENT */
+.payment{padding:100px 0;background:var(--white);}
+.pay-wrap{max-width:660px;margin:0 auto;}
+.pay-card{background:var(--offwhite);border-radius:20px;padding:48px;border:1px solid var(--grey-200);}
+.pay-card h3{font-size:1.5rem;margin-bottom:6px;}
+.pay-card .sub{color:var(--grey-500);font-size:0.92rem;margin-bottom:32px;}
+.field{margin-bottom:18px;}
+.field label{display:block;font-size:0.78rem;font-weight:600;color:var(--grey-700);margin-bottom:7px;text-transform:uppercase;letter-spacing:0.05em;}
+.field input,.field select{width:100%;padding:13px 16px;border:1.5px solid var(--grey-200);border-radius:8px;font-family:'DM Sans',sans-serif;font-size:0.93rem;color:var(--charcoal);outline:none;background:var(--white);transition:border-color .2s;}
+.field input:focus,.field select:focus{border-color:var(--emerald);}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+.pay-methods{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px;}
+.pay-m{flex:1;min-width:80px;text-align:center;padding:12px 8px;border-radius:8px;border:1.5px solid var(--grey-200);font-size:0.82rem;font-weight:600;color:var(--grey-700);cursor:pointer;transition:.2s;}
+.pay-m.active{border-color:var(--emerald);background:var(--emerald-tint);color:var(--emerald);}
+.pay-total{display:flex;justify-content:space-between;align-items:center;padding:20px 0;border-top:1px dashed var(--grey-200);margin:24px 0 0;}
+.pay-total .lbl{font-size:0.9rem;color:var(--grey-500);}
+.pay-total .amt{font-family:'Playfair Display',serif;font-size:2rem;font-weight:700;color:var(--emerald);}
+.pay-btn{width:100%;margin-top:20px;padding:16px;border-radius:8px;background:var(--emerald);color:#fff;font-family:'DM Sans',sans-serif;font-weight:700;font-size:1rem;border:none;cursor:pointer;transition:all .2s;}
+.pay-btn:hover{background:var(--emerald-light);transform:translateY(-2px);box-shadow:0 10px 28px rgba(15,92,74,0.3);}
+.secure{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:14px;font-size:0.78rem;color:var(--grey-400);}
+.pay-note{font-size:0.8rem;color:var(--grey-400);text-align:center;margin-top:12px;}
+
+/* TESTIMONIALS */
+.testimonials{padding:100px 0;background:var(--charcoal);}
+.testimonials .section-head h2{color:#fff;}
+.testimonials .section-head p{color:var(--grey-400);}
+.t-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+.t-card{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:16px;padding:32px;}
+.stars{color:#FBBF24;font-size:0.9rem;margin-bottom:14px;letter-spacing:2px;}
+.t-card blockquote{font-size:0.95rem;color:rgba(255,255,255,0.8);font-style:italic;line-height:1.8;margin-bottom:20px;}
+.t-card .who{font-size:0.82rem;color:var(--grey-400);font-weight:600;}
+.t-card .who span{color:#6EE7B7;}
+
+/* FAQ */
+.faq{padding:100px 0;background:var(--offwhite);}
+.faq-list{max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:14px;}
+.faq-item{background:var(--white);border-radius:12px;border:1px solid var(--grey-200);overflow:hidden;}
+.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;padding:20px 24px;background:none;border:none;font-family:'DM Sans',sans-serif;font-size:0.97rem;font-weight:600;color:var(--charcoal);cursor:pointer;text-align:left;gap:16px;}
+.faq-q .arrow{width:28px;height:28px;border-radius:50%;background:var(--emerald-tint);color:var(--emerald);display:flex;align-items:center;justify-content:center;font-size:1rem;flex-shrink:0;transition:transform .3s;}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease,padding .35s ease;}
+.faq-item.open .faq-a{max-height:200px;}
+.faq-a p{padding:0 24px 20px;font-size:0.92rem;color:var(--grey-500);line-height:1.8;}
+
+/* CONTACT */
+.contact{padding:100px 0;background:var(--white);}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start;}
+.contact-info h2{font-size:clamp(1.6rem,2.5vw,2.2rem);margin-bottom:16px;}
+.contact-info p{color:var(--grey-500);margin-bottom:32px;font-size:0.95rem;}
+.contact-items{display:flex;flex-direction:column;gap:20px;}
+.ci{display:flex;gap:14px;align-items:flex-start;}
+.ci-icon{width:42px;height:42px;border-radius:10px;background:var(--emerald-tint);display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0;}
+.ci-text h4{font-size:0.92rem;font-weight:600;color:var(--charcoal);margin-bottom:2px;}
+.ci-text p{font-size:0.88rem;color:var(--grey-500);}
+.contact-form .field input,.contact-form .field textarea{background:var(--offwhite);}
+.contact-form textarea{width:100%;padding:13px 16px;border:1.5px solid var(--grey-200);border-radius:8px;font-family:'DM Sans',sans-serif;font-size:0.93rem;outline:none;min-height:120px;resize:vertical;transition:border-color .2s;}
+.contact-form textarea:focus{border-color:var(--emerald);}
+
+/* FOOTER */
+footer{background:var(--charcoal);color:rgba(255,255,255,0.6);padding:48px 0 28px;}
+.footer-top{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:48px;margin-bottom:40px;}
+.footer-brand p{font-size:0.88rem;margin-top:12px;line-height:1.7;max-width:280px;}
+.footer-col h4{color:#fff;font-size:0.88rem;font-weight:600;margin-bottom:16px;font-family:'DM Sans',sans-serif;}
+.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:10px;}
+.footer-col ul a{font-size:0.85rem;color:rgba(255,255,255,0.6);transition:color .2s;}
+.footer-col ul a:hover{color:#fff;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,0.1);padding-top:24px;display:flex;justify-content:space-between;font-size:0.8rem;flex-wrap:wrap;gap:12px;}
+
+/* WHATSAPP FLOAT */
+.wa-float{position:fixed;bottom:30px;right:30px;z-index:999;background:#25D366;color:#fff;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(37,211,102,0.4);transition:transform .2s,box-shadow .2s;font-size:1.6rem;}
+.wa-float:hover{transform:scale(1.1);box-shadow:0 12px 32px rgba(37,211,102,0.5);}
+.wa-pulse{position:absolute;inset:-6px;border-radius:50%;border:2px solid rgba(37,211,102,0.4);animation:wapulse 2s infinite;}
+@keyframes wapulse{0%{transform:scale(1);opacity:1;}100%{transform:scale(1.4);opacity:0;}}
+
+/* MOBILE NAV */
+@media(max-width:900px){
+  nav ul{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;padding:20px 32px;gap:16px;border-bottom:1px solid var(--grey-200);box-shadow:0 8px 24px rgba(0,0,0,0.08);}
+  nav ul.open{display:flex;}
+  .menu-btn{display:block;}
+  .nav-cta{display:none;}
+  .hero .wrap,.about .wrap,.contact .wrap{grid-template-columns:1fr;}
+  .conditions-grid,.programs-grid,.t-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:20px;}
+  .footer-top{grid-template-columns:1fr;}
+  .topbar .tb-right{display:none;}
+  .row2{grid-template-columns:1fr;}
+  .pay-card{padding:28px 20px;}
+}
+@media(max-width:600px){
+  .wrap{padding:0 18px;}
+  section{padding:70px 0;}
+  .hero{padding:60px 0 60px;}
+}
+
+/* REVEAL */
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .55s ease,transform .55s ease;}
+.reveal.in{opacity:1;transform:none;}
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="tb-left">
+      <span class="tb-item">📍 Clinic: Delhi, India</span>
+      <span class="tb-item">🕒 Mon–Sat · 10am – 6pm</span>
+    </div>
+    <div class="tb-right">
+      <a href="tel:+91XXXXXXXXXX" class="tb-item">📞 +91 XXXXX XXXXX</a>
+      <a href="mailto:hello@nutritionistshivi.online" class="tb-item">✉️ hello@nutritionistshivi.online</a>
+    </div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header>
+  <div class="nav">
+    <a href="#top" class="logo">
+      <div class="logo-icon">
+        <svg viewBox="0 0 24 24"><path d="M12 2C8 2 5 6 5 10c0 5 7 12 7 12s7-7 7-12c0-4-3-8-7-8z"/><circle cx="12" cy="10" r="3"/></svg>
+      </div>
+      <div class="logo-text">
+        <span class="name">Shivi Gusain</span>
+        <span class="title">Clinical Nutritionist</span>
+      </div>
+    </a>
+    <nav>
+      <ul id="navList">
+        <li><a href="#about">About</a></li>
+        <li><a href="#conditions">Conditions</a></li>
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#pay">Pay Now</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="https://wa.me/91XXXXXXXXXX" class="nav-cta" target="_blank">Book Free Call</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="hero-tag">✦ Accepting New Clients — Delhi &amp; Online</div>
+      <h1>Eat well,<br><em>feel better,</em><br>live fully.</h1>
+      <p class="hero-sub">Personalised clinical nutrition for weight loss, PCOS, and diabetes — built around your blood work, your lifestyle, and your real goals. No crash diets. No generic plans.</p>
+      <div class="hero-stats">
+        <div class="stat"><div class="num">1000+</div><div class="lbl">Clients guided</div></div>
+        <div class="stat"><div class="num">7+</div><div class="lbl">Years experience</div></div>
+        <div class="stat"><div class="num">94%</div><div class="lbl">Plan adherence</div></div>
+      </div>
+      <div class="hero-btns">
+        <a href="#programs" class="btn btn-emerald">View Programs</a>
+        <a href="#contact" class="btn btn-outline">Ask a Question</a>
+      </div>
+    </div>
+    <div class="hero-card reveal">
+      <h3>Book a Free Consultation</h3>
+      <p>Tell me your goal — I'll tell you how I can help.</p>
+      <div class="consult-form">
+        <div class="field"><label>Your Name</label><input type="text" placeholder="Priya Sharma"></div>
+        <div class="field"><label>Phone / WhatsApp</label><input type="tel" placeholder="+91 98765 43210"></div>
+        <div class="field">
+          <label>Your Goal</label>
+          <select>
+            <option>Weight Loss</option>
+            <option>PCOS Management</option>
+            <option>Diabetes Care</option>
+            <option>Gut Health</option>
+            <option>General Wellness</option>
+          </select>
+        </div>
+        <button class="btn btn-emerald" style="width:100%;justify-content:center;margin-top:8px;" onclick="window.open('https://wa.me/91XXXXXXXXXX','_blank')">Request Free Call →</button>
+        <div class="trust-row">🔒 Your details are private and never shared.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-bar" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Weight Loss</span><span>PCOS Management</span><span>Diabetes Care</span><span>Gut Health</span><span>Thyroid Support</span><span>Sports Nutrition</span><span>Hormonal Balance</span><span>Clinical Nutrition</span><span>Online Consultations</span><span>Delhi Clinic</span>
+    <span>Weight Loss</span><span>PCOS Management</span><span>Diabetes Care</span><span>Gut Health</span><span>Thyroid Support</span><span>Sports Nutrition</span><span>Hormonal Balance</span><span>Clinical Nutrition</span><span>Online Consultations</span><span>Delhi Clinic</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="about-img-wrap reveal">
+      <div class="about-img">
+        <div class="about-img-placeholder">
+          <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="32" cy="20" r="12"/><path d="M10 56c0-12 9-20 22-20s22 8 22 20"/></svg>
+          <p>Upload your photo here</p>
+        </div>
+      </div>
+      <div class="about-badge">
+        <div class="big">7+</div>
+        <div class="sm">Years Clinical<br>Experience</div>
+      </div>
+    </div>
+    <div class="about-content reveal">
+      <span class="eyebrow">About Shivi Gusain</span>
+      <h2>Science-backed nutrition, shaped around your life.</h2>
+      <p>I'm Shivi Gusain, a clinical nutritionist based in Delhi with over 7 years of practice helping people rebuild their relationship with food — without restriction, without guesswork, and without crash diets.</p>
+      <p>Every plan I create begins with your actual reports, your blood work, your lifestyle, and your personal goals. I don't use templates. I use evidence.</p>
+      <p>My specialisations include weight management, PCOS and hormonal health, and type 2 diabetes nutrition — three areas where the right food choices genuinely change lives, not just numbers on a scale.</p>
+      <div class="quals">
+        <div class="qual">BSc &amp; MSc in Clinical Nutrition &amp; Dietetics</div>
+        <div class="qual">Certified Diabetes Educator</div>
+        <div class="qual">Member, Indian Dietetic Association</div>
+        <div class="qual">1000+ clients guided across India</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONDITIONS -->
+<section class="conditions" id="conditions">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">What I treat</span>
+      <h2>Conditions I specialise in</h2>
+      <p>Every condition is approached through personalised clinical nutrition — not a generic diet plan downloaded off the internet.</p>
+    </div>
+    <div class="conditions-grid">
+      <div class="cond-card reveal"><div class="cond-icon">⚖️</div><h3>Weight Management</h3><p>Sustainable fat loss built on your metabolism, not extreme calorie deficits. Includes weekly progress check-ins and meal adjustments.</p></div>
+      <div class="cond-card reveal"><div class="cond-icon">🌸</div><h3>PCOS &amp; Hormonal Health</h3><p>Insulin-focused meal planning designed around your cycle, symptoms, and lab markers. Real hormonal balance through food.</p></div>
+      <div class="cond-card reveal"><div class="cond-icon">🩺</div><h3>Diabetes &amp; Pre-Diabetes</h3><p>Blood-sugar friendly meal structuring coordinated with your physician's reports. HbA1c improvement without giving up your favourite foods.</p></div>
+      <div class="cond-card reveal"><div class="cond-icon">🌿</div><h3>Gut Health &amp; IBS</h3><p>A structured elimination-and-rebuild protocol for bloating, IBS, food sensitivities, and chronic digestive fatigue.</p></div>
+      <div class="cond-card reveal"><div class="cond-icon">🦋</div><h3>Thyroid Support</h3><p>Nutritional support for hypothyroidism and Hashimoto's, focused on reducing inflammation and supporting thyroid function.</p></div>
+      <div class="cond-card reveal"><div class="cond-icon">💪</div><h3>Sports &amp; Performance</h3><p>Performance and recovery-focused fueling for athletes, gymgoers, and serious fitness enthusiasts.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAMS -->
+<section class="programs" id="programs">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Plans &amp; Pricing</span>
+      <h2>Choose your program</h2>
+      <p>Starting packages — every plan is customised after your first consultation based on your reports and goals.</p>
+    </div>
+    <div class="programs-grid">
+      <div class="prog-card reveal">
+        <h3>Starter Plan</h3>
+        <p>One month to understand your body and build your baseline nutrition plan.</p>
+        <div class="prog-price">₹3,999 <span class="prog-period">/ month</span></div>
+        <div class="prog-divider"></div>
+        <ul class="prog-includes">
+          <li>Initial consultation (45 min)</li>
+          <li>Personalised meal plan</li>
+          <li>2 follow-up calls</li>
+          <li>WhatsApp support</li>
+        </ul>
+        <button class="btn-prog btn-prog-outline" onclick="document.getElementById('pay').scrollIntoView({behavior:'smooth'})">Get Started</button>
+      </div>
+      <div class="prog-card featured reveal">
+        <div class="prog-badge">⭐ Most Popular</div>
+        <h3>3-Month Transformation</h3>
+        <p>The plan most clients see real, lasting results with — three months of dedicated support.</p>
+        <div class="prog-price">₹9,999 <span class="prog-period">/ 3 months</span></div>
+        <div class="prog-divider"></div>
+        <ul class="prog-includes">
+          <li>Deep-dive initial consult (60 min)</li>
+          <li>Monthly personalised meal plans</li>
+          <li>Weekly progress check-ins</li>
+          <li>Lab report analysis</li>
+          <li>Daily WhatsApp support</li>
+          <li>Recipe &amp; grocery guidance</li>
+        </ul>
+        <button class="btn-prog btn-prog-white" onclick="document.getElementById('pay').scrollIntoView({behavior:'smooth'})">Choose This Plan</button>
+      </div>
+      <div class="prog-card reveal">
+        <h3>Single Consultation</h3>
+        <p>A one-time deep-dive session with a take-home plan. No subscription needed.</p>
+        <div class="prog-price">₹1,499 <span class="prog-period">/ session</span></div>
+        <div class="prog-divider"></div>
+        <ul class="prog-includes">
+          <li>45-minute consultation</li>
+          <li>Take-home nutrition plan</li>
+          <li>Report analysis</li>
+          <li>7-day WhatsApp follow-up</li>
+        </ul>
+        <button class="btn-prog btn-prog-outline" onclick="document.getElementById('pay').scrollIntoView({behavior:'smooth'})">Book Session</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PAYMENT -->
+<section class="payment" id="pay">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Payments</span>
+      <h2>Pay for your plan</h2>
+      <p>Secure checkout via Razorpay — UPI, credit card, debit card &amp; net banking all accepted.</p>
+    </div>
+    <div class="pay-wrap reveal">
+      <div class="pay-card">
+        <h3>Complete your payment</h3>
+        <p class="sub">Select your program below and pay securely. Confirmation is sent to your email instantly.</p>
+        <div class="field">
+          <label>Select Program</label>
+          <select id="planSelect">
+            <option value="3999">Starter Plan — ₹3,999/month</option>
+            <option value="9999" selected>3-Month Transformation — ₹9,999</option>
+            <option value="1499">Single Consultation — ₹1,499</option>
+            <option value="5999">PCOS Program — ₹5,999/month</option>
+            <option value="6499">Diabetes Care — ₹6,499/month</option>
+          </select>
+        </div>
+        <div class="row2">
+          <div class="field"><label>Full Name</label><input type="text" id="payName" placeholder="Your name"></div>
+          <div class="field"><label>Email</label><input type="email" id="payEmail" placeholder="you@email.com"></div>
+        </div>
+        <div class="field"><label>Phone / WhatsApp</label><input type="tel" id="payPhone" placeholder="+91 98765 43210"></div>
+        <div class="field">
+          <label>Payment Method</label>
+          <div class="pay-methods">
+            <div class="pay-m active" data-m="upi">UPI</div>
+            <div class="pay-m" data-m="card">Credit / Debit Card</div>
+            <div class="pay-m" data-m="netbanking">Net Banking</div>
+          </div>
+        </div>
+        <div class="pay-total">
+          <span class="lbl">Amount Payable</span>
+          <span class="amt" id="amtDisplay">₹9,999</span>
+        </div>
+        <button class="pay-btn" id="payBtn">Pay Securely with Razorpay 🔒</button>
+        <div class="secure">🔒 256-bit SSL encrypted · Powered by Razorpay</div>
+        <p class="pay-note" id="payNote">UPI · Credit Card · Debit Card · Net Banking · All accepted</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="testimonials">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow" style="color:#6EE7B7;">Client Results</span>
+      <h2>What clients say after 90 days</h2>
+      <p>Real people, real results — not stock photos and made-up quotes.</p>
+    </div>
+    <div class="t-grid">
+      <div class="t-card reveal">
+        <div class="stars">★★★★★</div>
+        <blockquote>"I'd tried five diets before Shivi. The difference was she actually looked at my thyroid reports and PCOS markers before writing a single thing. Three months later my cycles are regular for the first time in years."</blockquote>
+        <div class="who">Ananya R. · <span>PCOS Program</span></div>
+      </div>
+      <div class="t-card reveal">
+        <div class="stars">★★★★★</div>
+        <blockquote>"My HbA1c dropped from 8.2 to 6.7 in four months without giving up rice completely. That alone was worth every rupee. Shivi explains the why behind every food choice, which made it so much easier to stick to."</blockquote>
+        <div class="who">Rajeev M. · <span>Diabetes Care</span></div>
+      </div>
+      <div class="t-card reveal">
+        <div class="stars">★★★★★</div>
+        <blockquote>"Lost 11 kg in 3 months without starving once. The meal plan actually included food I enjoy — no boiled chicken and salad every day. Finally something that fits my Delhi lifestyle and food culture."</blockquote>
+        <div class="who">Sneha K. · <span>Weight Management</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">FAQ</span>
+      <h2>Frequently asked questions</h2>
+      <p>If you don't find your answer here, send me a WhatsApp message — I reply personally.</p>
+    </div>
+    <div class="faq-list reveal">
+      <div class="faq-item">
+        <button class="faq-q">Do you offer online consultations? <span class="arrow">+</span></button>
+        <div class="faq-a"><p>Yes — all consultations can be done online via video call. I work with clients across India and internationally. You don't need to be in Delhi to work with me.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">How soon will I see results? <span class="arrow">+</span></button>
+        <div class="faq-a"><p>Most clients notice energy improvements within 2 weeks. Measurable changes in weight, blood sugar, or PCOS symptoms typically show within 6–10 weeks of consistent adherence to the plan.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Do I need to share my medical reports? <span class="arrow">+</span></button>
+        <div class="faq-a"><p>Not mandatory, but strongly recommended. Seeing your blood work allows me to create a plan that's genuinely personalised — especially for diabetes, thyroid, and PCOS conditions.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Are the meal plans vegetarian-friendly? <span class="arrow">+</span></button>
+        <div class="faq-a"><p>Absolutely. I create plans for vegetarian, vegan, and non-vegetarian clients. Your food preferences and cultural context are factored in from day one — I'm based in Delhi and understand Indian food deeply.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">What payment methods do you accept? <span class="arrow">+</span></button>
+        <div class="faq-a"><p>I accept UPI, credit card, debit card, and net banking — all via Razorpay's secure checkout. You can pay directly on this website in the Pay Now section above.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Can I get a refund if I'm not happy? <span class="arrow">+</span></button>
+        <div class="faq-a"><p>I offer a free initial call so you can assess fit before paying. Once a plan has been created and delivered, refunds are handled case by case — please contact me directly if you have concerns.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="contact-info reveal">
+      <span class="eyebrow" style="display:block;margin-bottom:12px;">Get in touch</span>
+      <h2>Questions before you book?</h2>
+      <p>I reply to all messages personally within a few hours. WhatsApp is the fastest way to reach me.</p>
+      <div class="contact-items">
+        <div class="ci"><div class="ci-icon">📍</div><div class="ci-text"><h4>Clinic</h4><p>Delhi, India · Online consultations available</p></div></div>
+        <div class="ci"><div class="ci-icon">📞</div><div class="ci-text"><h4>WhatsApp / Call</h4><p>+91 XXXXX XXXXX</p></div></div>
+        <div class="ci"><div class="ci-icon">✉️</div><div class="ci-text"><h4>Email</h4><p>hello@nutritionistshivi.online</p></div></div>
+        <div class="ci"><div class="ci-icon">📸</div><div class="ci-text"><h4>Instagram</h4><p><a href="https://www.instagram.com/nutritionistshivi" target="_blank" style="color:var(--emerald);">@nutritionistshivi</a></p></div></div>
+        <div class="ci"><div class="ci-icon">🕒</div><div class="ci-text"><h4>Hours</h4><p>Monday – Saturday · 10am to 6pm IST</p></div></div>
+      </div>
+    </div>
+    <div class="contact-form reveal">
+      <div class="field"><label>Name</label><input type="text" placeholder="Your full name"></div>
+      <div class="field"><label>Email</label><input type="email" placeholder="you@email.com"></div>
+      <div class="field"><label>Phone</label><input type="tel" placeholder="+91 98765 43210"></div>
+      <div class="field"><label>Message</label><textarea placeholder="Tell me a bit about your health goal or what you'd like to know..."></textarea></div>
+      <button class="btn btn-emerald" style="width:100%;justify-content:center;margin-top:4px;">Send Message →</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo" style="margin-bottom:0;">
+          <div class="logo-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="2"><path d="M12 2C8 2 5 6 5 10c0 5 7 12 7 12s7-7 7-12c0-4-3-8-7-8z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div class="logo-text"><span class="name" style="color:#fff;">Shivi Gusain</span><span class="title">Clinical Nutritionist</span></div>
+        </div>
+        <p>Helping 1000+ clients across India eat better, feel better, and live healthier — through science-backed, personalised nutrition.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#conditions">Conditions</a></li>
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#pay">Pay Now</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Specialisations</h4>
+        <ul>
+          <li><a href="#conditions">Weight Loss</a></li>
+          <li><a href="#conditions">PCOS</a></li>
+          <li><a href="#conditions">Diabetes</a></li>
+          <li><a href="#conditions">Gut Health</a></li>
+          <li><a href="#conditions">Thyroid</a></li>
+          <li><a href="#conditions">Sports Nutrition</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Shivi Gusain · nutritionistshivi.online · All rights reserved</span>
+      <span>Designed with care · Delhi, India</span>
+    </div>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/91XXXXXXXXXX" class="wa-float" target="_blank" title="Chat on WhatsApp">
+  <div class="wa-pulse"></div>
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script>
+// Mobile menu
+const menuBtn = document.getElementById('menuBtn');
+const navList = document.getElementById('navList');
+menuBtn.addEventListener('click', () => navList.classList.toggle('open'));
+navList.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navList.classList.remove('open')));
+
+// Scroll reveal
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }});
+}, {threshold:0.08});
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+// FAQ accordion
+document.querySelectorAll('.faq-q').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const item = btn.parentElement;
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+    if(!isOpen) item.classList.add('open');
+  });
+});
+
+// Payment UI
+const planSelect = document.getElementById('planSelect');
+const amtDisplay = document.getElementById('amtDisplay');
+const payMs = document.querySelectorAll('.pay-m');
+const payNote = document.getElementById('payNote');
+
+function updateAmt(){
+  amtDisplay.textContent = '₹' + parseInt(planSelect.value).toLocaleString('en-IN');
+}
+planSelect.addEventListener('change', updateAmt);
+updateAmt();
+
+payMs.forEach(m => {
+  m.addEventListener('click', () => {
+    payMs.forEach(x => x.classList.remove('active'));
+    m.classList.add('active');
+  });
+});
+
+document.getElementById('payBtn').addEventListener('click', () => {
+  const name = document.getElementById('payName').value.trim();
+  const email = document.getElementById('payEmail').value.trim();
+  const phone = document.getElementById('payPhone').value.trim();
+  const amount = parseInt(planSelect.value);
+
+  if(!name || !email || !phone){
+    payNote.textContent = '⚠️ Please fill in your name, email, and phone first.';
+    payNote.style.color = '#DC2626';
+    return;
+  }
+
+  if(typeof Razorpay === 'undefined'){
+    payNote.textContent = 'Razorpay loading... please try again in a moment.';
+    payNote.style.color = '#92400E';
+    return;
+  }
+
+  const options = {
+    key: "YOUR_RAZORPAY_KEY_ID", // ← replace with your rzp_live_ key
+    amount: amount * 100,
+    currency: "INR",
+    name: "Nutritionist Shivi Gusain",
+    description: planSelect.options[planSelect.selectedIndex].text,
+    prefill: { name, email, contact: phone },
+    theme: { color: "#0F5C4A" },
+    handler: function(response){
+      payNote.textContent = '✅ Payment successful! ID: ' + response.razorpay_payment_id + ' — Check your email for confirmation.';
+      payNote.style.color = '#0F5C4A';
+      payNote.style.fontWeight = '600';
+    }
+  };
+  new Razorpay(options).open();
+});
+</script>
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+</body>
+</html>
